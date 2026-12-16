@@ -1,0 +1,1401 @@
+{
+ "start": "2026-12-16T18:15:51.350Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-16T18:25:05.910Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 47,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T18:27:52.924Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 36,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T18:30:12.459Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 33,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T18:32:24.787Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T18:48:56.538Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T18:56:51.033Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "dir": "/Users/rachan.kp/Desktop/personal/cafekefi",
+  "kind": "place",
+  "start": "2026-12-16T18:15:51.350Z",
+  "by": "start.mjs",
+  "url": null
+ },
+ "manual": true,
+ "roundKey": "311f5791b35794bf:c9d8ab34",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "311f5791b35794bf",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "fold-card",
+    "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)",
+    "msg": "the 384x576 card starts on the first screen and is cut at its bottom by section#top: its lower edge never shows",
+    "fix": "end the card inside the first screen, or start it lower, so its whole edge shows",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "fold-card"
+    ],
+    "wheres": [
+     "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)"
+    ]
+   },
+   {
+    "check": "fold-card",
+    "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)",
+    "msg": "the 384x576 card starts on the first screen and is cut at its bottom by section#top: its lower edge never shows",
+    "fix": "end the card inside the first screen, or start it lower, so its whole edge shows",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "fold-card"
+    ],
+    "wheres": [
+     "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)"
+    ]
+   },
+   {
+    "check": "fold-card",
+    "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only",
+    "msg": "the 384x576 card starts on the first screen and is cut at its bottom by section#top: its lower edge never shows",
+    "fix": "end the card inside the first screen, or start it lower, so its whole edge shows",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "fold-card"
+    ],
+    "wheres": [
+     "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only"
+    ]
+   },
+   {
+    "check": "webgl",
+    "where": "(the page)",
+    "msg": "5 WebGL contexts live at once (at most 4): canvas.vanta-canvas x4, canvas; 0.7 MP of canvas on the fullest screen; the checker held the page to 4 (0 freed off screen, 24 refused and measured as their fallback)",
+    "fix": "at most 4 live WebGL contexts: mount each effect when it comes on screen and destroy it when it leaves",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "webgl"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#kefi \"Why we called it Kefi\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#kefi \"Why we called it Kefi\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(8) \"when\"",
+    "msg": "a caption, label or muted line in #88877f on #efe9e0 reads 2.98:1 (needs 3:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(8) \"when\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(9) \"the\"",
+    "msg": "a caption, label or muted line in #b1aea5 on #efe9e0 reads 1.85:1 (needs 3:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(9) \"the\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(10) \"talk\"",
+    "msg": "a caption, label or muted line in #cac6bd on #efe9e0 reads 1.41:1 (needs 3:1); 18 like it, like \"is\", \"good\", \"and\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(10) \"talk\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only > img \"img: A tray of four coffees carried alon\"",
+    "msg": "photo-m189498721-500.jpg: 400x266 shown at 384x576, blown up 2.17x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only > img \"img: A tray of four coffees carried alon\""
+    ]
+   },
+   {
+    "check": "effects-fit",
+    "where": "(the page)",
+    "msg": "a place page asks for 29 WebGL contexts (canvas.vanta-canvas, div#fog, canvas): shader effects are for tech, software, AI and gaming pages",
+    "fix": "take the WebGL effects off this page: lead with its photographs, flat colour and type (effects are for tech, software, AI and gaming pages)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "effects-fit"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "effect-kind",
+    "where": "(the page)",
+    "msg": "a place page (--type) moves with the scroll: scroll libraries or timelines (ScrollTrigger, Lenis): effects fit tech, gaming and software pages and a product with a technical subject, never a place, shop or service page (house rule)",
+    "fix": "take the scroll-driven motion off: on a place, shop or service page the page scrolls plainly and the parts sit still",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "effect-kind"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "empty-area",
+    "where": "footer#notify \"Be here for the first pour\"",
+    "msg": "56% of the section is empty: 432px of empty rows between its content, in its 760px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-area"
+    ],
+    "wheres": [
+     "footer#notify \"Be here for the first pour\""
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "section#top",
+    "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "section#top"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#top \"Cafe Kefi opens soon in Bangalore Good c\"",
+    "msg": "the hero ends at 914px on a 900px screen, 14px below the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#top \"Cafe Kefi opens soon in Bangalore Good c\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#kefi \"Why we called it Kefi κέφι keh-fee, from\"",
+    "msg": "the section starts at 914px, 14px below the screen grid (1 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#kefi \"Why we called it Kefi κέφι keh-fee, from\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#coffee \"Getting the coffee right before we open \"",
+    "msg": "the section starts at 1814px, 14px below the screen grid (2 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#coffee \"Getting the coffee right before we open \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer#notify \"Be here for the first pour Leave your em\"",
+    "msg": "the section starts at 2714px, 14px below the screen grid (3 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer#notify \"Be here for the first pour Leave your em\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "h2#coffee-title \"Getting the coffee right before we open \"",
+    "msg": "headings of two sections show whole on one screen at 6 of 55 scroll positions (10.9%; at scroll 1200, 1250, 1300, 1350px), here with \"The\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "h2#coffee-title \"Getting the coffee right before we open \""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "a.skip \"Skip to content\"",
+    "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "a.skip \"Skip to content\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#fog",
+    "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index -1, not 0 (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#fog"
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)",
+    "msg": "a row item is cut by a frame round it: 384 x 318px of its 384 x 576px shows (SR-7)",
+    "fix": "show the row item whole: no frame cutting it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)"
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)",
+    "msg": "a row item is cut by a frame round it: 384 x 318px of its 384 x 576px shows (SR-7)",
+    "fix": "show the row item whole: no frame cutting it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)"
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only",
+    "msg": "a row item is cut by a frame round it: 384 x 318px of its 384 x 576px shows (SR-7)",
+    "fix": "show the row item whole: no frame cutting it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only"
+    ]
+   },
+   {
+    "check": "collide",
+    "where": "header.nav \"Cafe Kefi\"",
+    "msg": "at the top of the page the fixed bar covers the picture \"\": nothing scrolls it out from under the bar",
+    "fix": "on a phone nothing lies on anything else: let the section grow with its content (min-height for its screens, never a fixed height; --hm: 2 when it needs two) or cut what it holds; keep pictures and cards off the buttons; pad the page under a fixed bar by the bar's height (top: the first section; end: the footer)",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "collide"
+    ],
+    "wheres": [
+     "header.nav \"Cafe Kefi\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(3) \"that\"",
+    "msg": "a caption, label or muted line in #908e86 on #efe9e0 reads 2.71:1 (needs 3:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(3) \"that\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(4) \"takes\"",
+    "msg": "a caption, label or muted line in #b8b5ac on #efe9e0 reads 1.7:1 (needs 3:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(4) \"takes\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(5) \"over\"",
+    "msg": "a caption, label or muted line in #cac6bd on #efe9e0 reads 1.41:1 (needs 3:1); 23 like it, like \"a\", \"table\", \"when\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(5) \"over\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#top figure.frame",
+    "msg": "ends at x 504; the right line is 1320",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#top figure.frame"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#top figure.frame.frame--wide-only",
+    "msg": "starts at x 936; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#top figure.frame.frame--wide-only"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#kefi p.kefi__say \"keh-fee, from Greek\"",
+    "msg": "starts at x 732; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#kefi p.kefi__say \"keh-fee, from Greek\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#kefi p.kefi__text \"The spirit that takes over a tab\"",
+    "msg": "starts at x 732; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#kefi p.kefi__text \"The spirit that takes over a tab\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#coffee p.head-row__text \"Right now we’re dialling in the \"",
+    "msg": "starts at x 834; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#coffee p.head-row__text \"Right now we’re dialling in the \""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#coffee figure.frame.frame--zoom",
+    "msg": "ends at x 708; the right line is 1320",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#coffee figure.frame.frame--zoom"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#coffee figure.frame.frame--zoom",
+    "msg": "starts at x 732; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#coffee figure.frame.frame--zoom"
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "#top section.hero \"Cafe Kefi opens soon in Bangalor\"",
+    "msg": "ends at y 914, past the fold (900): 1.02 screens tall",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "#top section.hero \"Cafe Kefi opens soon in Bangalor\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#top figure.frame",
+    "msg": "starts at x 201; the lines are 20 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#top figure.frame"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "copy-headings",
+    "where": "h2#coffee-title \"Getting the coffee right before we open \"",
+    "msg": "\"Getting the coffee right before we open the door\" names no product, part, place or section (the one brand line a page may have)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "section#kefi > div.wrap > div.kefi__grid > p.kefi__word \"κέφι\"",
+    "msg": "21 lines of plain text set larger than the section headings (272px against h2 40px)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#kefi / section#coffee",
+    "msg": "369px between these sections, +32% against the median 279px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "nav > ul.nav__links > li:nth-of-type(3) > a.btn.btn--small \"Get the opening date\"",
+    "msg": "\"Get the opening date\" goes to #notify, in the footer",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-family",
+    "where": "header.nav",
+    "msg": "the nav changes form as the page scrolls: its fill changes from none to #efe9e0",
+    "fix": "keep one nav on every screen: the same bar, fill, links and type",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav > ul.nav__links > li:nth-of-type(1) > a.link \"The name\"",
+    "msg": "\"The name\" opens a section headed \"Why we called it Kefi\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "effect-kind",
+    "where": "(the page)",
+    "msg": "a place page (--type) loads effect libraries: cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js, cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js, unpkg.com/lenis@1.1.14/dist/lenis.min.js, cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js; check each is wanted",
+    "fix": "drop the effect library unless the page needs it for something that is not an effect",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "nav > ul.nav__links > li:nth-of-type(3) > a.btn.btn--small \"get the opening date\"",
+    "msg": "\"get the opening date\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#kefi \"Why we called it Kefi κέφι keh-fee, from\"",
+    "msg": "the content fills 51.7% of the section's height (466 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.wrap > div.footer__row > p.footer__credits > a.link.link--light \"Photo credits\"",
+    "msg": "a 82x26px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-styles",
+    "where": "a.skip \"Skip to content\"",
+    "msg": "on the phone 2 buttons run the full width of their column, but  \"Skip to content\" is 143px of 390px: one action in two sizes",
+    "fix": "give every button the same width rule on the phone: all full width, or all at their own width",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 83,
+   "layout": 13
+  }
+ },
+ "open": [
+  {
+   "check": "fold-card",
+   "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)",
+   "msg": "the 384x576 card starts on the first screen and is cut at its bottom by section#top: its lower edge never shows",
+   "fix": "end the card inside the first screen, or start it lower, so its whole edge shows",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "fold-card"
+   ],
+   "wheres": [
+    "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)"
+   ]
+  },
+  {
+   "check": "fold-card",
+   "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)",
+   "msg": "the 384x576 card starts on the first screen and is cut at its bottom by section#top: its lower edge never shows",
+   "fix": "end the card inside the first screen, or start it lower, so its whole edge shows",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "fold-card"
+   ],
+   "wheres": [
+    "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)"
+   ]
+  },
+  {
+   "check": "fold-card",
+   "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only",
+   "msg": "the 384x576 card starts on the first screen and is cut at its bottom by section#top: its lower edge never shows",
+   "fix": "end the card inside the first screen, or start it lower, so its whole edge shows",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "fold-card"
+   ],
+   "wheres": [
+    "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only"
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#kefi \"Why we called it Kefi\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#kefi \"Why we called it Kefi\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(8) \"when\"",
+   "msg": "a caption, label or muted line in #88877f on #efe9e0 reads 2.98:1 (needs 3:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(8) \"when\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(9) \"the\"",
+   "msg": "a caption, label or muted line in #b1aea5 on #efe9e0 reads 1.85:1 (needs 3:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(9) \"the\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(10) \"talk\"",
+   "msg": "a caption, label or muted line in #cac6bd on #efe9e0 reads 1.41:1 (needs 3:1); 18 like it, like \"is\", \"good\", \"and\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(10) \"talk\""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only > img \"img: A tray of four coffees carried alon\"",
+   "msg": "photo-m189498721-500.jpg: 400x266 shown at 384x576, blown up 2.17x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only > img \"img: A tray of four coffees carried alon\""
+   ]
+  },
+  {
+   "check": "empty-area",
+   "where": "footer#notify \"Be here for the first pour\"",
+   "msg": "56% of the section is empty: 432px of empty rows between its content, in its 760px of rows (WARN over 35%, FAIL over 50%)",
+   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-area"
+   ],
+   "wheres": [
+    "footer#notify \"Be here for the first pour\""
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "section#top",
+   "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "section#top"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#top \"Cafe Kefi opens soon in Bangalore Good c\"",
+   "msg": "the hero ends at 914px on a 900px screen, 14px below the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#top \"Cafe Kefi opens soon in Bangalore Good c\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#kefi \"Why we called it Kefi κέφι keh-fee, from\"",
+   "msg": "the section starts at 914px, 14px below the screen grid (1 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#kefi \"Why we called it Kefi κέφι keh-fee, from\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#coffee \"Getting the coffee right before we open \"",
+   "msg": "the section starts at 1814px, 14px below the screen grid (2 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#coffee \"Getting the coffee right before we open \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer#notify \"Be here for the first pour Leave your em\"",
+   "msg": "the section starts at 2714px, 14px below the screen grid (3 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer#notify \"Be here for the first pour Leave your em\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "h2#coffee-title \"Getting the coffee right before we open \"",
+   "msg": "headings of two sections show whole on one screen at 6 of 55 scroll positions (10.9%; at scroll 1200, 1250, 1300, 1350px), here with \"The\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "h2#coffee-title \"Getting the coffee right before we open \""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "a.skip \"Skip to content\"",
+   "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "a.skip \"Skip to content\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#fog",
+   "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index -1, not 0 (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#fog"
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)",
+   "msg": "a row item is cut by a frame round it: 384 x 318px of its 384 x 576px shows (SR-7)",
+   "fix": "show the row item whole: no frame cutting it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(1)"
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)",
+   "msg": "a row item is cut by a frame round it: 384 x 318px of its 384 x 576px shows (SR-7)",
+   "fix": "show the row item whole: no frame cutting it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame:nth-of-type(2)"
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only",
+   "msg": "a row item is cut by a frame round it: 384 x 318px of its 384 x 576px shows (SR-7)",
+   "fix": "show the row item whole: no frame cutting it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#top > div.wrap.hero__wrap > div.hero__strip > figure.frame.frame--wide-only"
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(3) \"that\"",
+   "msg": "a caption, label or muted line in #908e86 on #efe9e0 reads 2.71:1 (needs 3:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(3) \"that\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(4) \"takes\"",
+   "msg": "a caption, label or muted line in #b8b5ac on #efe9e0 reads 1.7:1 (needs 3:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(4) \"takes\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(5) \"over\"",
+   "msg": "a caption, label or muted line in #cac6bd on #efe9e0 reads 1.41:1 (needs 3:1); 23 like it, like \"a\", \"table\", \"when\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.kefi__grid > div.kefi__def > p.kefi__text > span.w:nth-of-type(5) \"over\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#top figure.frame",
+   "msg": "ends at x 504; the right line is 1320",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#top figure.frame"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#top figure.frame.frame--wide-only",
+   "msg": "starts at x 936; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#top figure.frame.frame--wide-only"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#kefi p.kefi__say \"keh-fee, from Greek\"",
+   "msg": "starts at x 732; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#kefi p.kefi__say \"keh-fee, from Greek\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#kefi p.kefi__text \"The spirit that takes over a tab\"",
+   "msg": "starts at x 732; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#kefi p.kefi__text \"The spirit that takes over a tab\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#coffee p.head-row__text \"Right now we’re dialling in the \"",
+   "msg": "starts at x 834; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#coffee p.head-row__text \"Right now we’re dialling in the \""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#coffee figure.frame.frame--zoom",
+   "msg": "ends at x 708; the right line is 1320",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#coffee figure.frame.frame--zoom"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#coffee figure.frame.frame--zoom",
+   "msg": "starts at x 732; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#coffee figure.frame.frame--zoom"
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "#top section.hero \"Cafe Kefi opens soon in Bangalor\"",
+   "msg": "ends at y 914, past the fold (900): 1.02 screens tall",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "#top section.hero \"Cafe Kefi opens soon in Bangalor\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#top figure.frame",
+   "msg": "starts at x 201; the lines are 20 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#top figure.frame"
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "webgl",
+   "where": "(the page)",
+   "msg": "5 WebGL contexts live at once (at most 4): canvas.vanta-canvas x4, canvas; 0.7 MP of canvas on the fullest screen; the checker held the page to 4 (0 freed off screen, 24 refused and measured as their fallback)",
+   "fix": "at most 4 live WebGL contexts: mount each effect when it comes on screen and destroy it when it leaves",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "webgl"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "one Vanta FOG context requested by the client brief; it is destroyed when the hero leaves the screen or the tab hides"
+  },
+  {
+   "check": "effects-fit",
+   "where": "(the page)",
+   "msg": "a place page asks for 29 WebGL contexts (canvas.vanta-canvas, div#fog, canvas): shader effects are for tech, software, AI and gaming pages",
+   "fix": "take the WebGL effects off this page: lead with its photographs, flat colour and type (effects are for tech, software, AI and gaming pages)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "effects-fit"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "the client brief asks for Vanta.js; it is the hero ground only, warm steam tones, no other effect on the page"
+  },
+  {
+   "check": "effect-kind",
+   "where": "(the page)",
+   "msg": "a place page (--type) moves with the scroll: scroll libraries or timelines (ScrollTrigger, Lenis): effects fit tech, gaming and software pages and a product with a technical subject, never a place, shop or service page (house rule)",
+   "fix": "take the scroll-driven motion off: on a place, shop or service page the page scrolls plainly and the parts sit still",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "effect-kind"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "the client brief asks for Vanta.js by name; the fog is the steam over the cup, one context, destroyed off-screen"
+  },
+  {
+   "check": "collide",
+   "where": "header.nav \"Cafe Kefi\"",
+   "msg": "at the top of the page the fixed bar covers the picture \"\": nothing scrolls it out from under the bar",
+   "fix": "on a phone nothing lies on anything else: let the section grow with its content (min-height for its screens, never a fixed height; --hm: 2 when it needs two) or cut what it holds; keep pictures and cards off the buttons; pad the page under a fixed bar by the bar's height (top: the first section; end: the footer)",
+   "widths": [
+    390,
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "collide"
+   ],
+   "wheres": [
+    "header.nav \"Cafe Kefi\""
+   ],
+   "reason": "the transparent nav sits over the hero's fog layer, a background, not a picture; nothing readable is covered"
+  }
+ ],
+ "warnCount": 11,
+ "at": "2026-12-16T18:30:12.460Z",
+ "openTold": true
+}

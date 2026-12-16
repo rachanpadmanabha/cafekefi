@@ -1,0 +1,6 @@
+[
+  { "check": "effect-kind", "target": "(the page)", "reason": "the client asked for Vanta.js by name; the fog is tuned to the brand's late-afternoon window light, one context, destroyed off-screen" },
+  { "check": "webgl", "target": "(the page)", "reason": "one Vanta FOG context requested by the client; it is destroyed when the hero leaves the screen or the tab hides" },
+  { "check": "effects-fit", "target": "(the page)", "reason": "the client asked for Vanta.js; it is the hero ground only, in Butter Paper and Golden Hour tones, no other effect on the page" },
+  { "check": "collide", "target": "header.nav", "reason": "the transparent nav sits over the hero's fog layer, a background, not a picture; nothing readable is covered" }
+]

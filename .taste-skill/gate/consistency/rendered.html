@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-IN" data-type="place" class="lenis lenis-scrolling"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cafe Kefi, a cafe opening soon in Bangalore</title>
+  <meta name="description" content="Cafe Kefi is a new cafe opening soon in Bangalore. Leave your email and we’ll write once, the week our doors open.">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta name="theme-color" content="#efe9e0">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cafe Kefi, opening soon in Bangalore">
+  <meta property="og:description" content="A new cafe for good coffee and high spirits. Leave your email to hear the week we open.">
+  <meta property="og:image" content="share.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&amp;family=GFS+Didot&amp;display=swap">
+  <link rel="preload" as="image" href="assets/img/photo-m201752739-960.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Hide the entrance targets only when motion will actually run; a 2.5 s safety net shows them if the scripts never arrive -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        d.classList.add('js-enter');
+        window.__kefiEnterTimer = setTimeout(function () { d.classList.remove('js-enter'); }, 2500);
+      }
+    })();
+  </script>
+</head>
+<body style="">
+  <!--
+    Cafe Kefi, coming soon. Static page, no build step.
+    Palette clay-pine (taste-skill deal for a cafe): warm stone ground, pine-green accent, for Bangalore the Garden City.
+    Type: Outfit (text and display) + GFS Didot (the Greek word only).
+    Motion: Vanta FOG as coffee steam in the hero, GSAP hero entrance, one scroll moment (the kefi definition lights word by word),
+    the footer name lifting in, Lenis smooth wheel scrolling. All of it rests under prefers-reduced-motion.
+  -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" data-nav="" data-past-hero="false" data-state="">
+    <div class="wrap nav__row">
+      <a class="wordmark" href="#top" aria-label="Cafe Kefi, back to top">
+        <span>Cafe Kefi</span>
+      </a>
+      <nav aria-label="Page">
+        <ul class="nav__links">
+          <li><a class="link" href="#kefi">The name</a></li>
+          <li><a class="link" href="#coffee">The coffee</a></li>
+          <li><a class="btn btn--small" href="#notify">Get the opening date</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero: fog (Vanta) as the steam, the name and city, the sign-up, three photographs rising from the bottom edge -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__fog" id="fog" aria-hidden="true"><canvas class="vanta-canvas" width="720" height="457" style="display: block; position: absolute; z-index: 0; top: 0px; left: 0px; width: 1440px; height: 914px; opacity: 0.4398;" aria-hidden="true"></canvas></div>
+
+      <div class="wrap hero__wrap">
+       <div class="hero-text hero__body">
+        <h1 class="hero__title" id="hero-title" data-enter="title">
+          <span class="mask"><span class="line" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">Cafe Kefi</span></span>
+          <span class="mask"><span class="line" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">opens soon</span></span>
+          <span class="mask"><span class="line" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">in Bangalore</span></span>
+        </h1>
+        <p class="hero__lede" data-enter="lede" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1; visibility: inherit;">Good coffee, a warm room, and tables nobody hurries to leave.</p>
+
+        <form class="signup" data-signup="" data-endpoint="" novalidate="" data-enter="form" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1; visibility: inherit;">
+          <label class="signup__label" for="email-hero">Your email</label>
+          <div class="signup__row">
+            <input class="field" id="email-hero" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@gmail.com" required="" aria-describedby="email-hero-msg">
+            <button class="btn" type="submit"><span class="btn__text">Get the opening date</span></button>
+          </div>
+          <p class="signup__msg" id="email-hero-msg" role="status" aria-live="polite">One email, the week we open. Nothing else.</p>
+        </form>
+       </div>
+
+       <div class="hero__strip">
+        <figure class="frame" data-enter="photo" style="">
+          <img src="assets/img/photo-m201752739-960.jpg" srcset="assets/img/photo-m201752739-500.jpg 500w, assets/img/photo-m201752739-960.jpg 960w" sizes="(max-width: 639px) 50vw, 400px" width="960" height="1433" alt="Milk steamed into a red pitcher at the machine, hands only" fetchpriority="high" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 40% 55%;">
+        </figure>
+        <figure class="frame" data-enter="photo" style="">
+          <img src="assets/img/photo-m28146075-960.jpg" srcset="assets/img/photo-m28146075-500.jpg 500w, assets/img/photo-m28146075-960.jpg 960w, assets/img/photo-m28146075-1280.jpg 1280w" sizes="(max-width: 639px) 50vw, 400px" width="1280" height="1910" alt="An espresso running into a small glass under the group head" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 50% 62%;">
+        </figure>
+        <figure class="frame frame--wide-only" data-enter="photo" style="">
+          <img src="assets/img/photo-m189498721-960.jpg" srcset="assets/img/photo-m189498721-500.jpg 500w, assets/img/photo-m189498721-960.jpg 960w, assets/img/photo-m189498721.jpg 1280w" sizes="400px" width="1280" height="853" alt="A tray of four coffees carried along a wooden bar" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 45% 60%;">
+        </figure>
+       </div>
+      </div>
+    </section>
+
+    <!-- 2. The name: the type moment. The definition lights word by word as it scrolls through (the one scroll-linked moment) -->
+    <section class="kefi" id="kefi" aria-labelledby="kefi-title">
+      <div class="wrap">
+        <h2 class="h2" id="kefi-title">Why we called it Kefi</h2>
+        <div class="kefi__grid">
+          <p class="kefi__word" lang="el" aria-label="κέφι, pronounced keh-fee">κέφι</p>
+          <div class="kefi__def">
+            <p class="kefi__say">keh-fee, from Greek</p>
+            <p class="kefi__text" data-highlight=""><span class="w" style="opacity: 0.7777;">The</span> <span class="w" style="opacity: 0.5809;">spirit</span> <span class="w" style="opacity: 0.3841;">that</span> <span class="w" style="opacity: 0.1873;">takes</span> <span class="w" style="opacity: 0.18;">over</span> <span class="w" style="opacity: 0.18;">a</span> <span class="w" style="opacity: 0.18;">table</span> <span class="w" style="opacity: 0.18;">when</span> <span class="w" style="opacity: 0.18;">the</span> <span class="w" style="opacity: 0.18;">talk</span> <span class="w" style="opacity: 0.18;">is</span> <span class="w" style="opacity: 0.18;">good</span> <span class="w" style="opacity: 0.18;">and</span> <span class="w" style="opacity: 0.18;">nobody</span> <span class="w" style="opacity: 0.18;">wants</span> <span class="w" style="opacity: 0.18;">to</span> <span class="w" style="opacity: 0.18;">leave.</span> <span class="w" style="opacity: 0.18;">It</span> <span class="w" style="opacity: 0.18;">isn’t</span> <span class="w" style="opacity: 0.18;">on</span> <span class="w" style="opacity: 0.18;">the</span> <span class="w" style="opacity: 0.18;">menu.</span> <span class="w" style="opacity: 0.18;">It’s</span> <span class="w" style="opacity: 0.18;">the</span> <span class="w" style="opacity: 0.18;">reason</span> <span class="w" style="opacity: 0.18;">for</span> <span class="w" style="opacity: 0.18;">it.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. The coffee: what's happening before the doors open, a pair of photographs -->
+    <section class="coffee" id="coffee" aria-labelledby="coffee-title">
+      <div class="wrap">
+        <div class="head-row">
+          <h2 class="h2" id="coffee-title">Getting the coffee right before we open the door</h2>
+          <p class="head-row__text">Right now we’re dialling in the grinder, pulling test shots and tasting more cups than is sensible. The first one we pour you should be worth the wait.</p>
+        </div>
+        <div class="pair">
+          <figure class="frame frame--zoom">
+            <img src="assets/img/photo-m187311853-1200.webp" width="1200" height="800" sizes="(max-width: 767px) 100vw, 50vw" alt="A barista's hands tamping ground coffee in a portafilter beside an espresso machine" loading="lazy" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 58% 50%">
+          </figure>
+          <figure class="frame frame--zoom">
+            <img src="assets/img/photo-m61713103-960.jpg" srcset="assets/img/photo-m61713103-500.jpg 500w, assets/img/photo-m61713103-960.jpg 960w, assets/img/photo-m61713103.jpg 1280w" sizes="(max-width: 767px) 100vw, 50vw" width="1280" height="853" alt="Filter coffee dripping into a glass server on a scale, kettles behind, warm low light" loading="lazy" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 58% 45%">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 4. Close on the brand band: the second sign-up, then the legal row -->
+  <footer class="closing" id="notify" aria-labelledby="notify-title">
+    <div class="wrap">
+      <div class="closing__call">
+        <h2 class="closing__title" id="notify-title" data-lift="">
+          <span class="mask"><span class="line" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);">Be here for</span></span>
+          <span class="mask"><span class="line" style="translate: none; rotate: none; scale: none; transform: translate(0%, 0.0033%) translate3d(0px, 0px, 0px);">the first pour</span></span>
+        </h2>
+        <div class="closing__side">
+          <p class="closing__text">Leave your email and we’ll write once, the week we open in Bangalore.</p>
+          <form class="signup signup--on-pine" data-signup="" data-endpoint="" novalidate="">
+            <label class="signup__label" for="email-close">Your email</label>
+            <div class="signup__row">
+              <input class="field" id="email-close" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@gmail.com" required="" aria-describedby="email-close-msg">
+              <button class="btn btn--light" type="submit"><span class="btn__text">Get the opening date</span></button>
+            </div>
+            <p class="signup__msg" id="email-close-msg" role="status" aria-live="polite">No spam, no list we sell. Just the date.</p>
+          </form>
+        </div>
+      </div>
+      <div class="footer__row">
+        <p>Cafe Kefi, Bangalore</p>
+        <p class="footer__credits"><a class="link link--light" href="credits.html">Photo credits</a></p>
+        <p>© <span data-year="">2026</span> Cafe Kefi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer=""></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js" defer=""></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.fog.min.js" defer=""></script>
+  <script src="main.js" defer=""></script>
+
+
+</body></html>
