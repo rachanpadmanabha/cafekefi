@@ -1,18 +1,15 @@
 <!doctype html>
-<html lang="en-IN" data-type="place">
+<html lang="en-IN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kefi, a cafe opening soon in Bangalore</title>
-  <meta name="description" content="Kefi is a cafe for good sandwiches, refills and staying a while, opening soon in Bangalore. Leave your email and we'll write once, the week we open.">
-  <meta name="page-type" content="place">
-  <meta name="site-kind" content="other">
-  <meta name="page-kind" content="place">
+  <meta name="description" content="Adulting? Leave it on the hook. Kefi is a little corner for refills, long chats and staying a while, opening soon in Bangalore.">
   <meta name="theme-color" content="#F8F3E3">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Kefi, opening soon in Bangalore">
-  <meta property="og:description" content="Adulting? Leave it on the hook. A cafe built for the hour, not the photo.">
+  <meta property="og:description" content="Something good is brewing. A little corner for refills, long chats and staying a while.">
   <meta property="og:image" content="share.png">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -20,208 +17,34 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Raleway is the brand's reading face. Sue Ellen Francisco stands in for KG Skinny Latte until the licensed webfont is added (styles.css, @font-face) -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&family=Sue+Ellen+Francisco&display=swap">
-
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Amatic+SC:wght@400;700&display=swap">
   <link rel="stylesheet" href="styles.css">
-
-  <!-- Hide the entrance targets only when motion will run; a 2.5 s safety net shows them if the scripts never arrive -->
-  <script>
-    (function () {
-      var d = document.documentElement;
-      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        d.classList.add('js-enter');
-        window.__kefiEnterTimer = setTimeout(function () { d.classList.remove('js-enter'); }, 2500);
-      }
-    })();
-  </script>
 </head>
 <body>
-  <!--
-    Kefi, coming soon. Static page, no build step. Built from "Kefi values.pdf" (the brand guidelines).
-    Colour: the six brand colours in big flat fields, approved pairings only (guidelines p. 21).
-    Type: Raleway for reading; KG Skinny Latte for headlines (Sue Ellen Francisco until the licensed webfont is added).
-    Logo: supplied artwork (assets/brand/logo-*.svg, lifted from the PDF as vector paths), never set in a font.
-    Motion: Vanta FOG as late-afternoon sun in the hero, a GSAP entrance, the hero shapes leaning toward the pointer,
-    one scroll moment (the marker settles on "Kefi" on the just-tipsy-enough scale), Lenis smooth wheel scrolling.
-  -->
-  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="top">
+      <img class="logo" src="assets/brand/logo-nightout.svg" width="120" height="93" alt="Kefi">
+    </header>
 
-  <header class="nav" data-nav>
-    <div class="wrap nav__row">
-      <a class="nav__logo" href="#top" aria-label="Kefi, back to top">
-        <img src="assets/brand/logo-nightout.svg" width="104" height="81" alt="">
+    <main class="main">
+      <p class="pill">Opening soon · Bangalore</p>
+      <h1 class="title">Adulting?<br> Leave it on the hook.</h1>
+      <p class="lede">Something good is brewing. A little corner for refills, long chats and staying a while.</p>
+
+      <a class="btn" href="https://www.instagram.com/cafekefi/" target="_blank" rel="noopener">
+        <svg class="btn__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/>
+        </svg>
+        Follow along on Instagram
       </a>
-      <nav aria-label="Page">
-        <ul class="nav__links">
-          <li><a class="link" href="#story">Our story</a></li>
-          <li><a class="link" href="#feeling">The feeling</a></li>
-          <li><a class="btn btn--small" href="#notify">Save me a seat</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+      <p class="handle">@cafekefi</p>
+    </main>
 
-  <main id="main">
-    <!-- 1. Hero: the sun through the window (Vanta fog), the door sign, the sign-up, the brand shapes -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero__fog" id="fog" aria-hidden="true"></div>
-      <span class="motif hero__motif" aria-hidden="true"></span>
-
-      <div class="wrap hero__wrap">
-        <div class="hero-text hero__text">
-          <h1 class="hero__title" id="hero-title" data-enter="title">
-            <span class="mask"><span class="line">Adulting?</span></span>
-            <span class="mask"><span class="line">Leave it on the hook.</span></span>
-          </h1>
-          <p class="hero__lede" data-enter="lede">Kefi is a cafe for good sandwiches, refills and staying a while. Opening soon in Bangalore.</p>
-
-          <form class="signup" data-signup data-endpoint="" novalidate data-enter="form">
-            <label class="signup__label" for="email-hero">Your email</label>
-            <div class="signup__row">
-              <input class="field" id="email-hero" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="email-hero-msg">
-              <button class="btn" type="submit"><span class="btn__text">Save me a seat</span></button>
-            </div>
-            <p class="signup__msg" id="email-hero-msg" role="status" aria-live="polite">One email, the week we open. Your inbox can wait.</p>
-          </form>
-        </div>
-
-        <div class="hero__shapes" aria-hidden="true" data-mouse>
-          <span class="shape shape--pickle" data-depth="0.03" data-enter="shape"></span>
-          <span class="shape shape--golden" data-depth="0.06" data-enter="shape"></span>
-          <span class="shape shape--tomato" data-depth="0.045" data-enter="shape"></span>
-          <span class="shape shape--night" data-depth="0.02" data-enter="shape">
-            <img src="assets/brand/logo-pickle.svg" width="200" height="155" alt="">
-          </span>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. Our story, on Night Out -->
-    <section class="story ground-night" id="story" aria-labelledby="story-title">
-      <span class="motif" aria-hidden="true"></span>
-      <div class="wrap story__wrap">
-        <h2 class="display story__title" id="story-title">Built for the hour, not the photo</h2>
-        <p class="story__lead">Kefi started with three friends, a gap in the city, and a feeling we couldn’t find anywhere else.</p>
-        <div class="story__cols">
-          <p>Most cafes in this city are designed to look good for ten minutes. We wanted one that feels good for an hour, where nobody asks you to perform.</p>
-          <p>So that’s the whole offer. Come in, let the adulting wait outside, and sit with people doing exactly what you’re doing: still figuring it out, and okay with that for now.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. The Kefi feeling: the just-tipsy-enough scale. The scroll moment: the marker travels from sober and settles on Kefi -->
-    <section class="feeling ground-pickle" id="feeling" aria-labelledby="feeling-title">
-      <span class="motif" aria-hidden="true"></span>
-      <div class="wrap">
-        <div class="feeling__head">
-          <h2 class="display feeling__title" id="feeling-title">Just tipsy enough</h2>
-          <p class="feeling__text">Kefi means joy, high spirits, and the mood that makes you stay for one more round. Think of the moment two drinks in: loosened up, laughing a little easier, kind to everyone at the table.</p>
-        </div>
-
-        <div class="scale" data-scale>
-          <div class="scale__track" aria-hidden="true">
-            <span class="scale__marker" data-marker>you, here</span>
-          </div>
-          <ol class="scale__stops">
-            <li class="stop stop--night">
-              <h3 class="stop__name">Stone-cold sober</h3>
-              <p>Stiff, polite, checking the time. Where most cafes live.</p>
-            </li>
-            <li class="stop stop--golden" data-kefi aria-current="true">
-              <h3 class="stop__name">Kefi</h3>
-              <span class="stop__tag">you, here</span>
-              <p>Warm, giddy, unhurried. Staying for one more. This is us.</p>
-            </li>
-            <li class="stop stop--jam">
-              <h3 class="stop__name">Too far</h3>
-              <p>Loud, messy, regrets tomorrow. Never where we go.</p>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. A person, not a word: the logo and the four letters -->
-    <section class="person ground-night" id="person" aria-labelledby="person-title">
-      <span class="motif" aria-hidden="true"></span>
-      <div class="wrap">
-        <h2 class="display person__title" id="person-title">A person, not a word</h2>
-        <div class="person__grid">
-          <dl class="person__letters person__letters--left">
-            <div class="letter"><dt>K</dt><dd>The adult in us. A capital letter, standing tall.</dd></div>
-            <div class="letter"><dt>e</dt><dd>Small, but stretched tall: the part of us trying very hard to hold it all together.</dd></div>
-          </dl>
-          <img class="person__logo" src="assets/brand/logo-pickle.svg" width="320" height="248" alt="The Kefi logo: the letters K, e, F and i drawn by hand inside a loose rounded frame">
-          <dl class="person__letters">
-            <div class="letter"><dt>F</dt><dd>The adult we rely on. Our support system, the people who hold us up.</dd></div>
-            <div class="letter"><dt>i</dt><dd>The child in all of us. A small part, and the bit of whimsy we never lose.</dd></div>
-          </dl>
-        </div>
-        <p class="person__frame">The frame is the space around them: the whole of us, held together in one place. That’s Kefi.</p>
-      </div>
-    </section>
-    <!-- 5. What we value -->
-    <section class="values" id="values" aria-labelledby="values-title">
-      <span class="motif values__motif" aria-hidden="true"></span>
-      <div class="wrap">
-        <div class="values__head">
-          <h2 class="display values__title" id="values-title">What we value</h2>
-          <p class="values__mission">Our mission: give grown-ups a place to put adulting down for an hour, over a good sandwich and people who get it.</p>
-        </div>
-        <ul class="values__list">
-          <li class="value value--night">
-            <h3 class="value__name">Stay, don’t perform</h3>
-            <p>Comfort over aesthetics for the feed. Seats you can sink into, light that’s kind to tired faces, and no one rushing you out.</p>
-          </li>
-          <li class="value value--pickle">
-            <h3 class="value__name">Figuring it out is fine</h3>
-            <p>Nobody here has it together, and that’s the comfort. We make room for people mid-way through their own story.</p>
-          </li>
-          <li class="value value--golden">
-            <h3 class="value__name">Generous by default</h3>
-            <p>Big sandwiches, refills, a real hello. Play is welcome; carelessness isn’t.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- 6. Close on Golden Hour: the second sign-up, then the legal row -->
-  <footer class="closing" id="notify" aria-labelledby="notify-title">
-    <div class="wrap">
-      <div class="closing__call">
-        <h2 class="display closing__title" id="notify-title" data-lift>
-          <span class="mask"><span class="line">Not open yet.</span></span>
-          <span class="mask"><span class="line">Save your seat.</span></span>
-        </h2>
-        <div class="closing__side">
-          <p class="closing__text">Leave your email and we’ll write once, the week our doors open in Bangalore. Until then we’re busy with paint, chairs and a lot of failed sandwiches.</p>
-          <form class="signup" data-signup data-endpoint="" novalidate>
-            <label class="signup__label" for="email-close">Your email</label>
-            <div class="signup__row">
-              <input class="field" id="email-close" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="email-close-msg">
-              <button class="btn" type="submit"><span class="btn__text">Save me a seat</span></button>
-            </div>
-            <p class="signup__msg" id="email-close-msg" role="status" aria-live="polite">No newsletter. Just the date.</p>
-          </form>
-        </div>
-      </div>
-      <div class="footer__row">
-        <img class="footer__logo" src="assets/brand/logo-jam.svg" width="96" height="74" alt="Kefi">
-        <p>Opening soon in Bangalore</p>
-        <p>Wi-Fi password, when we open: stopcheckingemail</p>
-        <p>&copy; <span data-year>2026</span> Kefi</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.fog.min.js" defer></script>
-  <script src="main.js" defer></script>
+    <footer class="foot">
+      <p>See you soon. Bring a friend.</p>
+    </footer>
+  </div>
 </body>
 </html>
